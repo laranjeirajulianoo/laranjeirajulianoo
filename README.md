@@ -1,160 +1,118 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=header"/>
-
 <div align="center">
-  <img src="https://ani-github.github.io/animegifs/full-metal-alchemist/AWESOME.gif" width="400"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Juliano Laranjeira — Software Engineer at BeFly" src="./assets/hero-light.svg" width="100%" />
+  </picture>
 </div>
 
-<h1 align="center">
-  👋 Hey, I'm Juliano Laranjeira 👋
-</h1>
+<p align="center">
+  <a href="https://laranjeira.blog"><strong>laranjeira.blog</strong></a> &nbsp;·&nbsp;
+  <a href="https://status.laranjeira.blog"><strong>status page</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/juliano-laranjeira-a11b43301/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:julianov1383@gmail.com"><strong>julianov1383@gmail.com</strong></a>
+</p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Software+Engineer+%F0%9F%92%BB;DevOps+%E2%9A%99%EF%B8%8F;Backend+Developer+%F0%9F%94%A7;Cloud+Architecture+Lover+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
-</h3>
+<br />
+
+I'm **Juliano Laranjeira**, a Software Engineer at [**BeFly**](https://www.befly.com.br) — one of Latin America's largest travel-tech ecosystems — focused on **backend engineering, cloud architecture, and infrastructure**.
+
+Outside of work, I build self-hosted tools, spin up labs just to break them and see how things work under the hood, and document the messy parts at [**laranjeira.blog**](https://laranjeira.blog) (in Portuguese, English, and Spanish).
+
+> Frontend isn't really my comfort zone, though I occasionally survive it with Astro and AI.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JulianoL13&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="JulianoL13" />
+  <img src="./assets/zine-banner.webp" alt="Editorial risograph desk illustration with laptop, homelab server, coffee mug, game controller, and citrus branch" width="100%" />
 </p>
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" /> About Me
+## Featured Project — [Toudai](https://github.com/laranjeirajulianoo/toudai)
 
-<img align="right" alt="Coding" width="350" src="https://ani-github.github.io/animegifs/full-metal-alchemist/defuq.gif">
-
-📍 **Brazil** | 💼 **Software Engineer** | ❤️ **DevOps & Backend**
-
-**🎯 Fields of Interest:**
-- System Design & Cloud Architecture
-- Distributed Systems
-- Infrastructure as Code
-
-**📚 Currently Learning:**
-- System Design Patterns
-- Advanced Kubernetes
-
-**🎮 Hobbies:**
-- Problem Solving
-- Contributing to Open Source
-- Breaking things to learn
-
-**⚡ Fun fact:** I hate frontend 😅
-
-<br clear="both">
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30" /> What I'm Up To
-
-- 🔭 Currently working on **Tech Travel**
-- 👯 Looking to collaborate on **Open Source Projects**
-- 🌱 Learning **System Design** & **Cloud Architecture**
-- 💬 Ask me about **DevOps, Backend, and Cloud**
-- 📫 Reach me at **julianov1383@gmail.com**
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="30" /> Tech Stack
-
-<div align="center">
-
-### 👨‍💻 Languages
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### 🚀 Frameworks & Runtime
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-
-### ⚡ Databases & Message Queues
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apache%20cassandra&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="30" /> GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JulianoL13&theme=tokyonight" alt="GitHub Profile Details"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JulianoL13&theme=tokyonight" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JulianoL13&theme=tokyonight&utcOffset=-3" alt="Productive Time"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JulianoL13&theme=tokyonight" alt="Top Languages by Repo"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JulianoL13&theme=tokyonight" alt="Top Languages by Commit"/>
-</div>
-
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=JulianoL13&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top Contributed Repos"/>
-</div>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=JulianoL13&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="JulianoL13" />
+<p align="center">
+  <a href="https://github.com/laranjeirajulianoo/toudai">
+    <img src="https://raw.githubusercontent.com/laranjeirajulianoo/toudai/main/assets/screenshots/status-page.png" alt="Toudai public status page showing HTTP and Heartbeat uptime strips, SSL warning badge, and recent resolved incident" width="100%" />
   </a>
-</div>
+</p>
+
+Zero-VPS **uptime, heartbeat (dead-man's switch), and SSL expiry monitor** built to run on Cloudflare's free tier (or anywhere via Docker). Ships with a public status page, live web admin UI, custom themes, and multi-channel webhook alerts.
+
+**Stack:** TypeScript · Hono · Cloudflare Workers · D1 / SQLite · Docker  
+**Links:** [Live demo (`status.laranjeira.blog`)](https://status.laranjeira.blog) · [Interactive overview & themes](https://laranjeirajulianoo.github.io/toudai/) · [Source](https://github.com/laranjeirajulianoo/toudai)
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/235294007-de441046-823e-4eff-89bf-d4df52858b65.gif" width="30" /> Connect With Me
+## Selected Projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[toudai](https://github.com/laranjeirajulianoo/toudai)** | Zero-VPS uptime, heartbeat, and SSL expiry monitor with status page and live admin UI | TypeScript · Cloudflare Workers · D1 · Docker |
+| **[infra-allapps](https://github.com/laranjeirajulianoo/infra-allapps)** | Self-hosted API gateway with Traefik, Let's Encrypt SSL, and a custom Go `ForwardAuth` service (hot-reload API keys, rate limiting, analytics) | Go · Traefik · Docker |
+| **[app-proxy-engine](https://github.com/laranjeirajulianoo/app-proxy-engine)** | Proxy aggregator engine built with Clean Architecture to support personal scraping workflows | Go · Redis · Docker |
+| **[app-game-deal-hunter](https://github.com/laranjeirajulianoo/app-game-deal-hunter)** | Game price comparator and deal history tracker across Steam, Nuuvem, PSN, and Xbox | Go |
+| **[poc-steam-harvest-data](https://github.com/laranjeirajulianoo/poc-steam-harvest-data)** | Automated Steam store data collector and scraper | Python · uv |
+| **[ops-homelab-iac](https://github.com/laranjeirajulianoo/ops-homelab-iac)** | Homelab Kubernetes manifests and DNS configuration as code | Kubernetes · DNS · IaC |
+| **[poc-cyber-lab](https://github.com/laranjeirajulianoo/poc-cyber-lab)** | Interactive CLI manager to spin up isolated multi-VM infrastructure labs | Shell · Vagrant · VirtualBox |
+| **[poc-campus-connect](https://github.com/laranjeirajulianoo/poc-campus-connect)** | REST API backend for campus connectivity (college team project at Wyden FACIMP) | TypeScript · Express · Prisma · PostgreSQL |
+| **[study-chip8](https://github.com/laranjeirajulianoo/study-chip8)** | CHIP-8 emulator implemented from scratch | C |
+
+---
+
+## Writing & Lab Notes
+
+Recent devlogs from **[laranjeira.blog](https://laranjeira.blog/pt/)** (series: *Biblioteca Off-Store*):
+
+- **[Pulling Sandboxie-Plus isolated games into Playnite](https://laranjeira.blog/pt/articles/sandboxie-plus-playnite-import/)** — Avoiding duplicate entries and lost playtime with a JSON import queue and a lightweight script extension.
+- **[Fixing UE5 micro-stutter in Sandboxie-Plus](https://laranjeira.blog/pt/articles/sandboxie-plus-ue5-optimization-copy-on-write/)** — Debugging 92.6% micro-stutter in *Phantom Blade Zero* and adopting a *"cartridge + memory card"* folder layout.
+- **[Isolating off-store Windows games with Sandboxie-Plus & AI](https://laranjeira.blog/pt/articles/sandboxie-plus-ai-game-isolation/)** — Container-like isolation on Windows, where the safety boundary actually stops, and automating config chores.
+
+---
+
+## Toolbox
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Go · TypeScript · C# · Python · C |
+| **Backend & Runtimes** | .NET · Node.js · Hono · Cloudflare Workers · Express · Prisma · Laravel |
+| **Cloud & Infra** | AWS · Docker · Kubernetes · Traefik · Terraform · GitHub Actions · Vagrant |
+| **Data & Messaging** | PostgreSQL · Redis · SQLite / D1 · Cassandra · RabbitMQ |
+
+---
+
+## Off the Clock
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/juliano-laranjeira-a11b43301/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:julianov1383@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://github.com/JulianoL13" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank">
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gaming-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gaming-light.svg" />
+    <img alt="Cartridge Shelf — Phantom Blade Zero, Pokémon, CHIP-8 & Preservation" src="./assets/gaming-light.svg" width="100%" />
+  </picture>
 </div>
+
+<p align="center">
+  <sub>When I'm not shipping backend services or tinkering with homelabs, I'm playing PC games, maintaining custom Pokémon skins (<a href="https://github.com/laranjeirajulianoo/coutmon-skins">coutmon-skins</a>), or building tools around game isolation and preservation.</sub>
+</p>
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="30" /> Vibing Right Now
+## Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laranjeirajulianoo/laranjeirajulianoo/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/laranjeirajulianoo/laranjeirajulianoo/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/laranjeirajulianoo/laranjeirajulianoo/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=5f0aj439aarzp0yk4uhpnvo4r&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=5f0aj439aarzp0yk4uhpnvo4r&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&mode=dark&bar_color=9b1379&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=5f0aj439aarzp0yk4uhpnvo4r&cover_image=true&theme=spotify-embed&show_offline=false&background_color=23201c&interchange=false&profanity=false&mode=dark&bar_color=d4552b&bar_color_cover=false" alt="Currently playing on Spotify" />
   </a>
 </p>
 
----
+<br />
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
-</div>
-
-<div align="center">
-  <img src="https://ani-github.github.io/animegifs/death-note/lookingaround.gif" width="300"/>
-</div>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JulianoL13&bg_color=0d1117&color=6C63FF&line=6C63FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=120&section=footer"/>
+<p align="center">
+  <sub>Brazil (UTC-3) · <a href="https://laranjeira.blog">Blog</a> · <a href="https://www.linkedin.com/in/juliano-laranjeira-a11b43301/">LinkedIn</a> · <a href="mailto:julianov1383@gmail.com">Email</a></sub>
+</p>

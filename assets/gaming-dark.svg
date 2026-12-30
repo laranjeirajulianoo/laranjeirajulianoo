@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="Off the Clock - Games and Setup">
+  <rect x="1" y="1" width="878" height="166" rx="10" fill="#23201c" stroke="#4a443c" stroke-width="1.3"/>
+
+  <!-- Header label -->
+  <text x="28" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#c7bfb0">CARTRIDGE SHELF · OFF THE CLOCK</text>
+  <text x="852" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#9c9385">SANDBOXIE-PLUS + PLAYNITE</text>
+  <line x1="28" y1="39" x2="852" y2="39" stroke="#efe8d8" stroke-width="1" stroke-opacity="0.14"/>
+
+  <!-- Cartridge 1 -->
+  <g transform="translate(28, 52)">
+    <rect x="0" y="0" width="262" height="78" rx="7" fill="#2c2823" stroke="#524b42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="7" height="78" rx="3" fill="#e86f47"/>
+    <text x="20" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#f19574">01 · PLAYING</text>
+    <text x="20" y="45" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f3ede0">Phantom Blade Zero</text>
+    <text x="20" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#a89f91">UE5 · tuned in Sandboxie-Plus</text>
+  </g>
+
+  <!-- Cartridge 2 -->
+  <g transform="translate(309, 52)">
+    <rect x="0" y="0" width="262" height="78" rx="7" fill="#2c2823" stroke="#524b42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="7" height="78" rx="3" fill="#5aa87d"/>
+    <text x="20" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#7ec99e">02 · FAVORITE SERIES</text>
+    <text x="20" y="45" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f3ede0">Pokémon</text>
+    <text x="20" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#a89f91">COUTMON custom skin packs</text>
+  </g>
+
+  <!-- Cartridge 3 -->
+  <g transform="translate(590, 52)">
+    <rect x="0" y="0" width="262" height="78" rx="7" fill="#2c2823" stroke="#524b42" stroke-width="1.2"/>
+    <rect x="0" y="0" width="7" height="78" rx="3" fill="#d8d0c0"/>
+    <text x="20" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#d8d0c0">03 · RETRO &amp; EMULATION</text>
+    <text x="20" y="45" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f3ede0">CHIP-8 &amp; Preservation</text>
+    <text x="20" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#a89f91">built an emulator from scratch in C</text>
+  </g>
+
+  <!-- Bottom hardware bar -->
+  <text x="28" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#a89f91">
+    <tspan fill="#f3ede0" font-weight="700">RIG:</tspan> Ryzen 7 7800X3D · Radeon RX 9070 XT · 32 GB RAM · 1440p
+  </text>
+  <text x="852" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#9c9385">
+    "cartridge + memory card" layout
+  </text>
+</svg>
