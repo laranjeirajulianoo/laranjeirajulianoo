@@ -51,3 +51,9 @@ Zero-VPS uptime, heartbeat (dead-man's switch), and SSL expiry monitor with a pu
     <img alt="GitHub contribution grid snake" src="https://raw.githubusercontent.com/laranjeirajulianoo/laranjeirajulianoo/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=5f0aj439aarzp0yk4uhpnvo4r&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=5f0aj439aarzp0yk4uhpnvo4r&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffa348&bar_color_cover=false" alt="spotify-github-profile" />
+  </a>
+</p>
